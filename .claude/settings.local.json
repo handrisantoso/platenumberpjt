@@ -1,0 +1,12 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python -m py_compile ai/vehicle_detector.py)",
+      "Bash(python -m py_compile backend/main.py backend/database.py backend/models.py backend/routes/vehicles.py backend/routes/entries.py backend/routes/dashboard.py ai/vehicle_detector.py ai/plate_ocr.py ai/tracker.py dashboard/app.py tests/test_vehicles.py tests/test_entries.py tests/test_tracker.py)",
+      "Bash(pip install *)",
+      "Bash(python -m pytest tests/test_vehicle_detector.py -v)",
+      "Bash(python -m py_compile ai/plate_ocr.py)",
+      "Bash(python *)"
+    ]
+  }
+}
