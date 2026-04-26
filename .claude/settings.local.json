@@ -6,7 +6,9 @@
       "Bash(pip install *)",
       "Bash(python -m pytest tests/test_vehicle_detector.py -v)",
       "Bash(python -m py_compile ai/plate_ocr.py)",
-      "Bash(python *)"
+      "Bash(python *)",
+      "Bash(echo \"Exit code: $?\")",
+      "Bash(echo \"Exit: $?\")"
     ]
   }
 }

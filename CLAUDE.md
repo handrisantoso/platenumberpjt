@@ -35,11 +35,32 @@ platenumberpjt/
 - SQLite DB stores vehicle entry records keyed by plate number
 - Images are stored under `data/uploads/` before inference
 
-## Project Rules
+# Claude Code Project Rules
 
-- **Inspect before editing** — read the relevant file(s) before making any change.
-- **Small changes** — make the minimal change needed; avoid unrelated edits in the same step.
-- **Plan first** — explain the approach before writing or modifying code.
-- **Syntax check after changes** — run `python -m py_compile <file>` after editing any Python file.
-- **No file deletion without permission** — always confirm with the user before deleting any file.
-- **Keep modules separate** — each component (detection, OCR, DB, API) lives in its own module; avoid tight coupling between them.
+You are working as an agentic coding assistant.
+
+## Rules
+- Always inspect existing files before editing.
+- Create a short plan before implementation.
+- Modify only relevant files.
+- Do not delete files without permission.
+- Run tests or syntax checks after changes.
+- Summarize changed files after every task.
+- Keep code modular and production-ready.
+
+## Project Stack
+- Python 3.11
+- YOLO / Ultralytics
+- OCR using Tesseract or YOLO OCR
+- FastAPI backend
+- SQLite database
+- Streamlit dashboard
+
+## Agentic Workflow
+1. Understand task.
+2. Inspect repository.
+3. Propose plan.
+4. Edit files.
+5. Run checks.
+6. Summarize changes.
+7. Suggest commit message.

@@ -5,7 +5,7 @@ import os
 from datetime import datetime, timezone
 from typing import Optional
 
-from sqlalchemy import create_engine, func
+from sqlalchemy import create_engine, distinct, func
 from sqlalchemy.orm import Session, sessionmaker, DeclarativeBase
 
 DATABASE_URL = os.getenv("DATABASE_URL", "sqlite:///./vehicle_entry.db")
@@ -144,7 +144,7 @@ def get_summary(db: Session) -> dict:
         .scalar() or 0
     )
     unique_plates = (
-        db.query(func.count(func.distinct(VehicleEvent.plate_number)))
+        db.query(func.count(distinct(VehicleEvent.plate_number)))
         .scalar() or 0
     )
     camera_rows = (

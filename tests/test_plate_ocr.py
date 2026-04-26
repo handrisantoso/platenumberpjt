@@ -129,7 +129,6 @@ def test_read_plate_alias_calls_recognize_plate(tmp_path, monkeypatch):
 # ---------------------------------------------------------------------------
 
 def test_recognize_plate_missing_path_raises(tmp_path):
-    ocr._ocr_backend = "tesseract"  # skip backend check
     ocr._ocr_backend = None
     ocr.MOCK_OCR = True
     try:
